@@ -46,10 +46,9 @@ services:
   - Motion design
   - Video editing
   - AI-assisted image making
-clients:
-  - Sample Client One
-  - Sample Client Two
-  - Sample Client Three
+# Client list hidden for now. Uncomment and add real names to show "Selected clients":
+# clients:
+#   - Client name
 ---
 
 <p class="greet">Hi! I'm Angelo Joy.</p>
